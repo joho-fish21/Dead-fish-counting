@@ -157,8 +157,8 @@ The challenge development set is used for development-stage backbone selection, 
 
 Because of their size, the complete datasets, model weights, and experimental outputs will be provided through Baidu Netdisk:
 
-- **Baidu Netdisk link**: To be updated
-- **Access code**: To be updated
+- **Baidu Netdisk link**: https://pan.baidu.com/s/1XW2F_A9sGUTXiYfFzp96_A?pwd=3d3a
+- **Access code**: 3d3a
 
 The complete package is expected to contain:
 
